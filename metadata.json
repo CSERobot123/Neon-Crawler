@@ -1,0 +1,5 @@
+{
+  "name": "Neon Crawler",
+  "description": "A grid-based dungeon crawler with a strict move-limit mechanic and procedural levels.",
+  "requestFramePermissions": []
+}
